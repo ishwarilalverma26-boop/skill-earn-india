@@ -1,0 +1,5 @@
+# Privacy Notice — Deployment draft
+
+This learning app uses local browser storage for the Phase-1 learning progress and profile. Phase-2 server features, when configured, process a student's mobile number for OTP login, a signed session cookie, account role, subscription status, and admin-published lesson data in Cloudflare D1. MSG91 processes OTP delivery/verification; Razorpay processes subscription payments and sends signed webhook events. Payment card/bank credentials are handled by the payment provider and must never be collected by this app.
+
+Before public launch, the operator must replace this draft with their legal name, business/contact details, exact data retention/deletion policy, grievance/support contact, processor details, applicable Indian privacy and consumer requirements, and a clear parent/guardian consent process for minors. Collect only information necessary to provide the service. Do not ask students to submit Aadhaar, bank passwords, payment card data, or OTPs to an administrator. Never share OTPs.
